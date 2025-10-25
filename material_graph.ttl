@@ -1,0 +1,1077 @@
+@prefix mat: <http://makeathon.fhnw.ch/materials#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+mat:MaterialMatrix rdfs:label "Material Matrix" ;
+    mat:hasSubtype mat:Belaege,
+        mat:Gehoelzpflanzungen,
+        mat:Gruenflaechen,
+        mat:Treppenanlagen,
+        mat:Wasserflaechen .
+
+mat:016 a mat:Material ;
+    rdfs:label "0/16" .
+
+mat:02 a mat:Material ;
+    rdfs:label "0/2" ;
+    mat:hasSubtype mat:Standard,
+        mat:besondere_Koernungen .
+
+mat:032 a mat:Material ;
+    rdfs:label "0/32" .
+
+mat:08 a mat:Material ;
+    rdfs:label "0/8" ;
+    mat:hasSubtype mat:016,
+        mat:032,
+        mat:geschliffen .
+
+mat:2_Seiten_gebrochen_rest_gesaegt a mat:Material ;
+    rdfs:label "2 Seiten gebrochen, rest gesägt" .
+
+mat:AC_11_L a mat:Material ;
+    rdfs:label "AC 11 L" .
+
+mat:AC_11_N a mat:Material ;
+    rdfs:label "AC 11 N" .
+
+mat:AC_11_S a mat:Material ;
+    rdfs:label "AC 11 S" .
+
+mat:AC_16_N a mat:Material ;
+    rdfs:label "AC 16 N" .
+
+mat:AC_4_L a mat:Material ;
+    rdfs:label "AC 4 L" ;
+    mat:hasSubtype mat:mit_Einstreu,
+        mat:ohne_Einstreu .
+
+mat:AC_8_L a mat:Material ;
+    rdfs:label "AC 8 L" .
+
+mat:AC_8_N a mat:Material ;
+    rdfs:label "AC 8 N" .
+
+mat:AC_8_S a mat:Material ;
+    rdfs:label "AC 8 S" .
+
+mat:AC_L a mat:Material ;
+    rdfs:label "AC L" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T1,
+        mat:Verkehrslastklasse_T2,
+        mat:Verkehrslastklasse_TP .
+
+mat:AC_MR a mat:Material ;
+    rdfs:label "AC MR" .
+
+mat:AC_N a mat:Material ;
+    rdfs:label "AC N" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T1,
+        mat:Verkehrslastklasse_T2,
+        mat:Verkehrslastklasse_T3,
+        mat:Verkehrslastklasse_TP .
+
+mat:AC_S a mat:Material ;
+    rdfs:label "AC S" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T3,
+        mat:Verkehrslastklasse_T4 .
+
+mat:Aluminium a mat:Material ;
+    rdfs:label "Aluminium" .
+
+mat:Asphaltbelaege a mat:Material ;
+    rdfs:label "Asphaltbeläge" ;
+    mat:hasSubtype mat:Gussasphalt,
+        mat:Walzasphalt .
+
+mat:Asphaltbeton_AC a mat:Material ;
+    rdfs:label "Asphaltbeton AC" ;
+    mat:hasSubtype mat:AC_L,
+        mat:AC_MR,
+        mat:AC_N,
+        mat:AC_S .
+
+mat:Baeume a mat:Material ;
+    rdfs:label "Bäume" ;
+    mat:hasSubtype mat:Laubbaeume,
+        mat:Nadelbaeume .
+
+mat:Basalt a mat:Material ;
+    rdfs:label "Basalt" .
+
+mat:Belaege a mat:Material ;
+    rdfs:label "Beläge" ;
+    mat:hasSubtype mat:Asphaltbelaege,
+        mat:Betonbelaege,
+        mat:Festkiesbelaege,
+        mat:Holzbelaege,
+        mat:Pflasterbelaege,
+        mat:Plattenbelaege,
+        mat:Spiel-_und_Sportbelaege,
+        mat:begruente_Belaege,
+        mat:ungebundene_Belaege .
+
+mat:Betonbelaege a mat:Material ;
+    rdfs:label "Betonbeläge" ;
+    mat:hasSubtype mat:einschichtig,
+        mat:zweischichtig .
+
+mat:Betonfertigtreppen a mat:Material ;
+    rdfs:label "Betonfertigtreppen" ;
+    mat:hasSubtype mat:bekleidet,
+        mat:unbekleidet .
+
+mat:Betonplatten a mat:Material ;
+    rdfs:label "Betonplatten" ;
+    mat:hasSubtype mat:Gebundene_Bauweise,
+        mat:Mischbauweise,
+        mat:Ungebundene_Bauweise .
+
+mat:Betonrasengitter a mat:Material ;
+    rdfs:label "Betonrasengitter" .
+
+mat:Blockstufen a mat:Material ;
+    rdfs:label "Blockstufen" ;
+    mat:hasSubtype mat:Beton,
+        mat:Holz,
+        mat:Naturstein .
+
+mat:Bodendecker a mat:Material ;
+    rdfs:label "Bodendecker" .
+
+mat:Bogenpfaesterung a mat:Material ;
+    rdfs:label "Bogenpfästerung" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T1,
+        mat:Verkehrslastklasse_T2,
+        mat:Verkehrslastklasse_T3,
+        mat:Verkehrslastklasse_T4,
+        mat:Verkehrslastklasse_TL,
+        mat:Verkehrslastklasse_ZP .
+
+mat:Chaussierungen a mat:Material ;
+    rdfs:label "Chaussierungen" .
+
+mat:Dauerbepflanzungen a mat:Material ;
+    rdfs:label "Dauerbepflanzungen" ;
+    mat:hasSubtype mat:Bodendecker,
+        mat:Geophyten,
+        mat:Stauden .
+
+mat:Edelstahl a mat:Material ;
+    rdfs:label "Edelstahl" .
+
+mat:Fallschutzbelaege a mat:Material ;
+    rdfs:label "Fallschutzbeläge" ;
+    mat:hasSubtype mat:gebunden,
+        mat:ungebunden .
+
+mat:Fallschutzplatten a mat:Material ;
+    rdfs:label "Fallschutzplatten" ;
+    mat:hasSubtype mat:Gummivorsatz,
+        mat:Vollgummiplatten .
+
+mat:Festkiesbelaege a mat:Material ;
+    rdfs:label "Festkiesbeläge" .
+
+mat:Fischgraetpflaesterung a mat:Material ;
+    rdfs:label "Fischgrätpflästerung" .
+
+mat:Formhecken a mat:Material ;
+    rdfs:label "Formhecken" .
+
+mat:Fugenbild a mat:Material ;
+    rdfs:label "Fugenbild" ;
+    mat:hasSubtype mat:Verkehrlastklasse,
+        mat:rechteckige_Platten .
+
+mat:Fugenbild_Hersteller a mat:Material ;
+    rdfs:label "Fugenbild Hersteller" .
+
+mat:Gebrauchsrasen a mat:Material ;
+    rdfs:label "Gebrauchsrasen" .
+
+mat:Gehoelzpflanzungen a mat:Material ;
+    rdfs:label "Gehölzpflanzungen" ;
+    mat:hasSubtype mat:Baeume,
+        mat:Hecken,
+        mat:Straeucher .
+
+mat:Geophyten a mat:Material ;
+    rdfs:label "Geophyten" .
+
+mat:Geschliffen a mat:Material ;
+    rdfs:label "Geschliffen" .
+
+mat:Gesteinsart a mat:Material ;
+    rdfs:label "Gesteinsart" ;
+    mat:hasSubtype mat:2_Seiten_gebrochen_rest_gesaegt,
+        mat:allseitig_gebrochen,
+        mat:allseitig_gesaegt .
+
+mat:Granit a mat:Material ;
+    rdfs:label "Granit" ;
+    mat:hasSubtype mat:Oberseite_bruchrau_Rest_gesaegt,
+        mat:Oberseite_gesaegt_und_aufgeraut_Rest_gesaegt,
+        mat:allseitig_bruchrau .
+
+mat:Granulat a mat:Material ;
+    rdfs:label "Granulat" ;
+    mat:hasSubtype mat:Gummihackschnitzel .
+
+mat:Gruenflaechen a mat:Material ;
+    rdfs:label "Grünflächen" ;
+    mat:hasSubtype mat:Pflanzflaechen,
+        mat:Rasenflaechen,
+        mat:Wiesenflaechen .
+
+mat:Gummibord a mat:Material ;
+    rdfs:label "Gummibord" .
+
+mat:Gummihackschnitzel a mat:Material ;
+    rdfs:label "Gummihackschnitzel" .
+
+mat:Gummivorsatz a mat:Material ;
+    rdfs:label "Gummivorsatz" .
+
+mat:Gussasphalt a mat:Material ;
+    rdfs:label "Gussasphalt" ;
+    mat:hasSubtype mat:MA .
+
+mat:Hartbeton a mat:Material ;
+    rdfs:label "Hartbeton" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T1 .
+
+mat:Hecken a mat:Material ;
+    rdfs:label "Hecken" ;
+    mat:hasSubtype mat:Formhecken,
+        mat:Wildhecken .
+
+mat:Hohlblockstufen a mat:Material ;
+    rdfs:label "Hohlblockstufen" ;
+    mat:hasSubtype mat:Farbe .
+
+mat:Holzart a mat:Material ;
+    rdfs:label "Holzart" ;
+    mat:hasSubtype mat:gehobelt,
+        mat:saegerau .
+
+mat:Holzbelaege a mat:Material ;
+    rdfs:label "Holzbeläge" ;
+    mat:hasSubtype mat:Holzpflaster,
+        mat:Terrassendielen .
+
+mat:Holzhackschnitzel a mat:Material ;
+    rdfs:label "Holzhackschnitzel" .
+
+mat:Holzpflaster a mat:Material ;
+    rdfs:label "Holzpflaster" .
+
+mat:Kanten_gebrochen a mat:Material ;
+    rdfs:label "Kanten gebrochen" ;
+    mat:hasSubtype mat:gebrauchte_Steine,
+        mat:neue_Steine .
+
+mat:Kanten_gefast a mat:Material ;
+    rdfs:label "Kanten gefast" ;
+    mat:hasSubtype mat:gebrauchte_Steine,
+        mat:neue_Steine .
+
+mat:Kies_816 a mat:Material ;
+    rdfs:label "Kies 8/16" .
+
+mat:Kiesbelaege a mat:Material ;
+    rdfs:label "Kiesbeläge" .
+
+mat:Korkfallschutzbelag a mat:Material ;
+    rdfs:label "Korkfallschutzbelag" .
+
+mat:Kreispflaesterung a mat:Material ;
+    rdfs:label "Kreispflästerung" .
+
+mat:Kreuzfuge a mat:Material ;
+    rdfs:label "Kreuzfuge" .
+
+mat:Kunststeinpflaesterungen a mat:Material ;
+    rdfs:label "Kunststeinpflästerungen" ;
+    mat:hasSubtype mat:ungebundene_Bauweise .
+
+mat:Kunststoffrasen a mat:Material ;
+    rdfs:label "Kunststoffrasen" ;
+    mat:hasSubtype mat:unverfuellt,
+        mat:verfuellt .
+
+mat:Laubbaeume a mat:Material ;
+    rdfs:label "Laubbäume" .
+
+mat:MA a mat:Material ;
+    rdfs:label "MA" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T1,
+        mat:Verkehrslastklasse_T2,
+        mat:Verkehrslastklasse_T3 .
+
+mat:MA_11_S a mat:Material ;
+    rdfs:label "MA 11 S" .
+
+mat:MA_8_S a mat:Material ;
+    rdfs:label "MA 8 S" .
+
+mat:Metallkante a mat:Material ;
+    rdfs:label "Metallkante" ;
+    mat:hasSubtype mat:Aluminium,
+        mat:Edelstahl,
+        mat:Stahl_behandelt,
+        mat:Stahl_roh .
+
+mat:Nadelbaeume a mat:Material ;
+    rdfs:label "Nadelbäume" .
+
+mat:Natursteinpflaesterungen a mat:Material ;
+    rdfs:label "Natursteinpflästerungen" ;
+    mat:hasSubtype mat:Gebundene_Bauweise,
+        mat:Mischbauweise,
+        mat:Ungebundene_Bauweise .
+
+mat:Natursteinplatten a mat:Material ;
+    rdfs:label "Natursteinplatten" ;
+    mat:hasSubtype mat:Gebundene_Bauweise,
+        mat:Ungebundene_Bauweise .
+
+mat:Oberflaeche_Konsruktionsktionsbeton a mat:Material ;
+    rdfs:label "Oberfläche Konsruktionsktionsbeton" .
+
+mat:Ornatmentpflaesterung a mat:Material ;
+    rdfs:label "Ornatmentpflästerung" .
+
+mat:PA a mat:Material ;
+    rdfs:label "PA" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T1,
+        mat:Verkehrslastklasse_T2,
+        mat:Verkehrslastklasse_T3,
+        mat:Verkehrslastklasse_TP .
+
+mat:PA_11 a mat:Material ;
+    rdfs:label "PA 11" .
+
+mat:PA_8 a mat:Material ;
+    rdfs:label "PA 8" ;
+    mat:hasSubtype mat:schwarz .
+
+mat:PUR-Belaege a mat:Material ;
+    rdfs:label "PUR-Beläge" ;
+    mat:hasSubtype mat:nicht_wasserdurchlaessig,
+        mat:wasserdurchlaessig .
+
+mat:Pflanzflaechen a mat:Material ;
+    rdfs:label "Pflanzflächen" ;
+    mat:hasSubtype mat:Dauerbepflanzungen,
+        mat:Wechselbepflanzungen .
+
+mat:Pflasterbelaege a mat:Material ;
+    rdfs:label "Pflasterbeläge" ;
+    mat:hasSubtype mat:Kunststeinpflaesterungen,
+        mat:Natursteinpflaesterungen .
+
+mat:Plattenbelaege a mat:Material ;
+    rdfs:label "Plattenbeläge" ;
+    mat:hasSubtype mat:Betonplatten,
+        mat:Natursteinplatten .
+
+mat:Porphyr a mat:Material ;
+    rdfs:label "Porphyr" ;
+    mat:hasSubtype mat:Oberseite_bruchrau_Rest_gesaegt,
+        mat:Oberseite_gesaegt_und_aufgeraut_Rest_gesaegt,
+        mat:allseitig_bruchrau .
+
+mat:Quarzsandstein a mat:Material ;
+    rdfs:label "Quarzsandstein" ;
+    mat:hasSubtype mat:Oberseite_bruchrau_Rest_gesaegt,
+        mat:Oberseite_gesaegt_und_aufgeraut_Rest_gesaegt,
+        mat:allseitig_bruchrau .
+
+mat:Rasenflaechen a mat:Material ;
+    rdfs:label "Rasenflächen" ;
+    mat:hasSubtype mat:Gebrauchsrasen,
+        mat:Sportrasen .
+
+mat:Rasenfugenpflaster a mat:Material ;
+    rdfs:label "Rasenfugenpflaster" .
+
+mat:Rasengitterplatten_aus_Kunststoff a mat:Material ;
+    rdfs:label "Rasengitterplatten aus Kunststoff" .
+
+mat:Rasengittersteine a mat:Material ;
+    rdfs:label "Rasengittersteine" ;
+    mat:hasSubtype mat:Betonrasengitter,
+        mat:Rasengitterplatten_aus_Kunststoff .
+
+mat:Reihenpflaesterung a mat:Material ;
+    rdfs:label "Reihenpflästerung" .
+
+mat:Retentionsmulden a mat:Material ;
+    rdfs:label "Retentionsmulden" .
+
+mat:Rindenmulch a mat:Material ;
+    rdfs:label "Rindenmulch" .
+
+mat:SMA a mat:Material ;
+    rdfs:label "SMA" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T3,
+        mat:Verkehrslastklasse_T4 .
+
+mat:SMA_11 a mat:Material ;
+    rdfs:label "SMA 11" .
+
+mat:SMA_8 a mat:Material ;
+    rdfs:label "SMA 8" ;
+    mat:hasSubtype mat:mit_Einstreu,
+        mat:ohne_Einstreu .
+
+mat:Sand_052 a mat:Material ;
+    rdfs:label "Sand 0.5/2" .
+
+mat:Schotterrasen a mat:Material ;
+    rdfs:label "Schotterrasen" .
+
+mat:Schuppenpflaesterung a mat:Material ;
+    rdfs:label "Schuppenpflästerung" .
+
+mat:Schwimmbaeder a mat:Material ;
+    rdfs:label "Schwimmbäder" .
+
+mat:Schwimmteiche a mat:Material ;
+    rdfs:label "Schwimmteiche" .
+
+mat:Spiel-_und_Sportbelaege a mat:Material ;
+    rdfs:label "Spiel- und Sportbeläge" ;
+    mat:hasSubtype mat:Fallschutzbelaege,
+        mat:Kunststoffrasen,
+        mat:PUR-Belaege,
+        mat:Spritzbeschichtete_Belaege .
+
+mat:Splittmastixasphalt a mat:Material ;
+    rdfs:label "Splittmastixasphalt" ;
+    mat:hasSubtype mat:SMA .
+
+mat:Sportrasen a mat:Material ;
+    rdfs:label "Sportrasen" .
+
+mat:Spritzbeschichtete_Belaege a mat:Material ;
+    rdfs:label "Spritzbeschichtete Beläge" ;
+    mat:hasSubtype mat:nicht_wasserdurchlaessig,
+        mat:wasserdurchlaessig .
+
+mat:Stahl_behandelt a mat:Material ;
+    rdfs:label "Stahl behandelt" .
+
+mat:Stahl_roh a mat:Material ;
+    rdfs:label "Stahl roh" .
+
+mat:Standard a mat:Material ;
+    rdfs:label "Standard" ;
+    mat:hasSubtype mat:besenstrich,
+        mat:geschliffen,
+        mat:gestrahlt .
+
+mat:Stauden a mat:Material ;
+    rdfs:label "Stauden" .
+
+mat:Steindicke_160mm a mat:Material ;
+    rdfs:label "Steindicke 160mm" .
+
+mat:Steindicke_180mm a mat:Material ;
+    rdfs:label "Steindicke 180mm" .
+
+mat:Stellstufen a mat:Material ;
+    rdfs:label "Stellstufen" ;
+    mat:hasSubtype mat:Beton,
+        mat:Gummibord,
+        mat:Holz,
+        mat:Metallkante,
+        mat:Naturstein .
+
+mat:Straeucher a mat:Material ;
+    rdfs:label "Sträucher" ;
+    mat:hasSubtype mat:immergruen,
+        mat:wechselgruen .
+
+mat:Teiche a mat:Material ;
+    rdfs:label "Teiche" .
+
+mat:Terrassendielen a mat:Material ;
+    rdfs:label "Terrassendielen" .
+
+mat:Treppenanlagen a mat:Material ;
+    rdfs:label "Treppenanlagen" ;
+    mat:hasSubtype mat:Betonfertigtreppen,
+        mat:Blockstufen,
+        mat:Stellstufen,
+        mat:Winkelstufen .
+
+mat:Verbund a mat:Material ;
+    rdfs:label "Verbund" .
+
+mat:Verkehrlastklasse a mat:Material ;
+    rdfs:label "Verkehrlastklasse" ;
+    mat:hasSubtype mat:rechteckige_Platten .
+
+mat:Verkehrslastklasse_ZP a mat:Material ;
+    rdfs:label "Verkehrslastklasse ZP" ;
+    mat:hasSubtype mat:Flusswackenstein,
+        mat:Pflasterstein_Typ_1113,
+        mat:Pflasterstein_Typ_68,
+        mat:Pflasterstein_Typ_811 .
+
+mat:Versiegelung a mat:Material ;
+    rdfs:label "Versiegelung" .
+
+mat:Vollgummiplatten a mat:Material ;
+    rdfs:label "Vollgummiplatten" .
+
+mat:Vollstufen a mat:Material ;
+    rdfs:label "Vollstufen" ;
+    mat:hasSubtype mat:Farbe .
+
+mat:Vorsatz_mit_Hartbeton a mat:Material ;
+    rdfs:label "Vorsatz mit Hartbeton" .
+
+mat:Vorsatz_mit_Kunststeinplatten a mat:Material ;
+    rdfs:label "Vorsatz mit Kunststeinplatten" .
+
+mat:Vorsatz_mit_Natursteinplatten a mat:Material ;
+    rdfs:label "Vorsatz mit Natursteinplatten" .
+
+mat:Walzasphalt a mat:Material ;
+    rdfs:label "Walzasphalt" ;
+    mat:hasSubtype mat:Asphaltbeton_AC,
+        mat:Splittmastixasphalt,
+        mat:offenporiger_Asphalt .
+
+mat:Wasserbecken a mat:Material ;
+    rdfs:label "Wasserbecken" .
+
+mat:Wasserflaechen a mat:Material ;
+    rdfs:label "Wasserflächen" ;
+    mat:hasSubtype mat:kuenstlich,
+        mat:natuerlich_gestaltet .
+
+mat:Wasserlaeufe a mat:Material ;
+    rdfs:label "Wasserläufe" .
+
+mat:Wechselbepflanzungen a mat:Material ;
+    rdfs:label "Wechselbepflanzungen" .
+
+mat:Wiesenflaechen a mat:Material ;
+    rdfs:label "Wiesenflächen" .
+
+mat:Wildhecken a mat:Material ;
+    rdfs:label "Wildhecken" .
+
+mat:Wildpflaesterung a mat:Material ;
+    rdfs:label "Wildpflästerung" .
+
+mat:Winkelstufen a mat:Material ;
+    rdfs:label "Winkelstufen" ;
+    mat:hasSubtype mat:Beton .
+
+mat:abgesaeuert a mat:Material ;
+    rdfs:label "abgesäuert" .
+
+mat:allseitig_gebrochen a mat:Material ;
+    rdfs:label "allseitig gebrochen" .
+
+mat:allseitig_gesaegt a mat:Material ;
+    rdfs:label "allseitig gesägt" ;
+    mat:hasSubtype mat:geflammt,
+        mat:geschliffen,
+        mat:gestockt,
+        mat:schariert .
+
+mat:begruente_Belaege a mat:Material ;
+    rdfs:label "begrünte Beläge" ;
+    mat:hasSubtype mat:Rasenfugenpflaster,
+        mat:Rasengittersteine,
+        mat:Schotterrasen .
+
+mat:bekleidet a mat:Material ;
+    rdfs:label "bekleidet" ;
+    mat:hasSubtype mat:Vorsatz_mit_Hartbeton,
+        mat:Vorsatz_mit_Kunststeinplatten,
+        mat:Vorsatz_mit_Natursteinplatten .
+
+mat:besondere_Koernungen a mat:Material ;
+    rdfs:label "besondere Körnungen" ;
+    mat:hasSubtype mat:besenstrich,
+        mat:geschliffen,
+        mat:gestrahlt .
+
+mat:einschichtig a mat:Material ;
+    rdfs:label "einschichtig" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T1 .
+
+mat:fugenlos a mat:Material ;
+    rdfs:label "fugenlos" ;
+    mat:hasSubtype mat:Fallschutzplatten,
+        mat:Granulat .
+
+mat:gebunden a mat:Material ;
+    rdfs:label "gebunden" ;
+    mat:hasSubtype mat:Korkfallschutzbelag,
+        mat:fugenlos .
+
+mat:gegrindet a mat:Material ;
+    rdfs:label "gegrindet" .
+
+mat:gehobelt a mat:Material ;
+    rdfs:label "gehobelt" ;
+    mat:hasSubtype mat:behandelt,
+        mat:unbehandelt .
+
+mat:immergruen a mat:Material ;
+    rdfs:label "immergrün" .
+
+mat:kuenstlich a mat:Material ;
+    rdfs:label "künstlich" ;
+    mat:hasSubtype mat:Schwimmbaeder,
+        mat:Schwimmteiche,
+        mat:Wasserbecken .
+
+mat:natuerlich_gestaltet a mat:Material ;
+    rdfs:label "natürlich gestaltet" ;
+    mat:hasSubtype mat:Retentionsmulden,
+        mat:Teiche,
+        mat:Wasserlaeufe .
+
+mat:offenporiger_Asphalt a mat:Material ;
+    rdfs:label "offenporiger Asphalt" ;
+    mat:hasSubtype mat:PA .
+
+mat:saegerau a mat:Material ;
+    rdfs:label "sägerau" ;
+    mat:hasSubtype mat:behandelt,
+        mat:unbehandelt .
+
+mat:schalungsglatt a mat:Material ;
+    rdfs:label "schalungsglatt" ;
+    mat:hasSubtype mat:gefast,
+        mat:scharfkantig .
+
+mat:unbekleidet a mat:Material ;
+    rdfs:label "unbekleidet" ;
+    mat:hasSubtype mat:Oberflaeche_Konsruktionsktionsbeton .
+
+mat:ungebunden a mat:Material ;
+    rdfs:label "ungebunden" ;
+    mat:hasSubtype mat:Holzhackschnitzel,
+        mat:Kies_816,
+        mat:Rindenmulch,
+        mat:Sand_052 .
+
+mat:ungebundene_Bauweise a mat:Material ;
+    rdfs:label "ungebundene Bauweise" ;
+    mat:hasSubtype mat:Fugenbild_Hersteller,
+        mat:Kreuzfuge,
+        mat:Steindicke_40mm,
+        mat:Verbund .
+
+mat:ungebundene_Belaege a mat:Material ;
+    rdfs:label "ungebundene Beläge" ;
+    mat:hasSubtype mat:Kiesbelaege,
+        mat:wassergebundene_Belaege .
+
+mat:unverfuellt a mat:Material ;
+    rdfs:label "unverfüllt" .
+
+mat:verfuellt a mat:Material ;
+    rdfs:label "verfüllt" .
+
+mat:wasserdurchlaessige_Platten a mat:Material ;
+    rdfs:label "wasserdurchlässige Platten" .
+
+mat:wassergebundene_Belaege a mat:Material ;
+    rdfs:label "wassergebundene Beläge" ;
+    mat:hasSubtype mat:Chaussierungen .
+
+mat:wasserundurchlaessige_Platten a mat:Material ;
+    rdfs:label "wasserundurchlässige Platten" ;
+    mat:hasSubtype mat:Produkt .
+
+mat:wechselgruen a mat:Material ;
+    rdfs:label "wechselgrün" .
+
+mat:zweischichtig a mat:Material ;
+    rdfs:label "zweischichtig" ;
+    mat:hasSubtype mat:Hartbeton .
+
+mat:Betonsteine a mat:Material ;
+    rdfs:label "Betonsteine" ;
+    mat:hasSubtype mat:Produkt .
+
+mat:Gneiss a mat:Material ;
+    rdfs:label "Gneiss" ;
+    mat:hasSubtype mat:Oberseite_bruchrau_Rest_gesaegt,
+        mat:Oberseite_gesaegt_und_aufgeraut_Rest_gesaegt,
+        mat:allseitig_bruchrau .
+
+mat:Holz a mat:Material ;
+    rdfs:label "Holz" ;
+    mat:hasSubtype mat:Holzart .
+
+mat:Klinker a mat:Material ;
+    rdfs:label "Klinker" ;
+    mat:hasSubtype mat:Produkt .
+
+mat:MA_11_N a mat:Material ;
+    rdfs:label "MA 11 N" .
+
+mat:MA_4_N a mat:Material ;
+    rdfs:label "MA 4 N" ;
+    mat:hasSubtype mat:ohne_Einstreu .
+
+mat:MA_8_N a mat:Material ;
+    rdfs:label "MA 8 N" .
+
+mat:Mischbauweise a mat:Material ;
+    rdfs:label "Mischbauweise" .
+
+mat:Naturstein a mat:Material ;
+    rdfs:label "Naturstein" ;
+    mat:hasSubtype mat:Gesteinsart,
+        mat:Trittflaeche_Festkies,
+        mat:Trittflaeche_Plattenbelag,
+        mat:Trittflaeche_Vegetation,
+        mat:Trittflaeche_asphaltiert,
+        mat:Trittflaeche_ausbetoniert,
+        mat:Trittflaeche_ausgepflastert,
+        mat:Trittflaeche_chaussiert .
+
+mat:Standard_Geruestkorn a mat:Material ;
+    rdfs:label "Standard Gerüstkorn" ;
+    mat:hasSubtype mat:mit_Oberflaechenbearbeitung,
+        mat:ohne_Oberflaechenbearbeitung,
+        mat:sepzielles_Geruestkorn .
+
+mat:Steindicke_40mm a mat:Material ;
+    rdfs:label "Steindicke 40mm" ;
+    mat:hasSubtype mat:Verkehrslastklasse_T1,
+        mat:Verkehrslastklasse_T2,
+        mat:Verkehrslastklasse_T3,
+        mat:Verkehrslastklasse_T4,
+        mat:Verkehrslastklasse_TL,
+        mat:wasserundurchlaessige_Steine .
+
+mat:Steindicke_60mm a mat:Material ;
+    rdfs:label "Steindicke 60mm" ;
+    mat:hasSubtype mat:wasserdurchlaessige_Steine,
+        mat:wasserundurchlaessige_Steine .
+
+mat:Trittflaeche_Festkies a mat:Material ;
+    rdfs:label "Trittfläche Festkies" .
+
+mat:Trittflaeche_Plattenbelag a mat:Material ;
+    rdfs:label "Trittfläche Plattenbelag" .
+
+mat:Trittflaeche_Vegetation a mat:Material ;
+    rdfs:label "Trittfläche Vegetation" .
+
+mat:Trittflaeche_asphaltiert a mat:Material ;
+    rdfs:label "Trittfläche asphaltiert" .
+
+mat:Trittflaeche_ausbetoniert a mat:Material ;
+    rdfs:label "Trittfläche ausbetoniert" .
+
+mat:Trittflaeche_ausgepflastert a mat:Material ;
+    rdfs:label "Trittfläche ausgepflastert" .
+
+mat:Trittflaeche_chaussiert a mat:Material ;
+    rdfs:label "Trittfläche chaussiert" .
+
+mat:Verkehrslastklasse_TL a mat:Material ;
+    rdfs:label "Verkehrslastklasse TL" ;
+    mat:hasSubtype mat:Flusswackenstein,
+        mat:Pflasterstein_Typ_1113,
+        mat:Pflasterstein_Typ_68,
+        mat:Pflasterstein_Typ_811,
+        mat:Steindicke_40mm,
+        mat:Steindicke_60mm,
+        mat:Steindicke_80mm .
+
+mat:behandelt a mat:Material ;
+    rdfs:label "behandelt" .
+
+mat:geflammt a mat:Material ;
+    rdfs:label "geflammt" ;
+    mat:hasSubtype mat:Format,
+        mat:gefast,
+        mat:scharfkantig .
+
+mat:gestockt a mat:Material ;
+    rdfs:label "gestockt" ;
+    mat:hasSubtype mat:gefast,
+        mat:scharfkantig .
+
+mat:nicht_wasserdurchlaessig a mat:Material ;
+    rdfs:label "nicht wasserdurchlässig" .
+
+mat:ohne_Oberflaechenbearbeitung a mat:Material ;
+    rdfs:label "ohne Oberflächenbearbeitung" ;
+    mat:hasSubtype mat:mit_Oberflaechenbearbeitung .
+
+mat:rechteckige_Platten a mat:Material ;
+    rdfs:label "rechteckige Platten" ;
+    mat:hasSubtype mat:Gneiss,
+        mat:wasserdurchlaessige_Platten,
+        mat:wasserundurchlaessige_Platten .
+
+mat:schariert a mat:Material ;
+    rdfs:label "schariert" ;
+    mat:hasSubtype mat:gefast,
+        mat:scharfkantig .
+
+mat:unbehandelt a mat:Material ;
+    rdfs:label "unbehandelt" .
+
+mat:wasserdurchlaessig a mat:Material ;
+    rdfs:label "wasserdurchlässig" .
+
+mat:wasserdurchlaessige_Steine a mat:Material ;
+    rdfs:label "wasserdurchlässige Steine" ;
+    mat:hasSubtype mat:Betonsteine .
+
+mat:Beton a mat:Material ;
+    rdfs:label "Beton" ;
+    mat:hasSubtype mat:Farbe,
+        mat:Hohlblockstufen,
+        mat:Trittflaeche_Festkies,
+        mat:Trittflaeche_Plattenbelag,
+        mat:Trittflaeche_Vegetation,
+        mat:Trittflaeche_asphaltiert,
+        mat:Trittflaeche_ausbetoniert,
+        mat:Trittflaeche_ausgepflastert,
+        mat:Trittflaeche_chaussiert,
+        mat:Vollstufen .
+
+mat:Color a mat:Material ;
+    rdfs:label "Color" ;
+    mat:hasSubtype mat:Standard_Geruestkorn,
+        mat:sepzielles_Geruestkorn .
+
+mat:Farbe a mat:Material ;
+    rdfs:label "Farbe" ;
+    mat:hasSubtype mat:gestrahlt,
+        mat:schalungsglatt .
+
+mat:Flusswackenstein a mat:Material ;
+    rdfs:label "Flusswackenstein" .
+
+mat:Format a mat:Material ;
+    rdfs:label "Format" ;
+    mat:hasSubtype mat:scharfkantig .
+
+mat:Gebundene_Bauweise a mat:Material ;
+    rdfs:label "Gebundene Bauweise" .
+
+mat:Pflasterstein_Typ_1416 a mat:Material ;
+    rdfs:label "Pflasterstein Typ 14/16" .
+
+mat:Pflasterstein_Typ_68 a mat:Material ;
+    rdfs:label "Pflasterstein Typ 6/8" ;
+    mat:hasSubtype mat:Basalt,
+        mat:Gneiss,
+        mat:Granit,
+        mat:Porphyr,
+        mat:Quarzsandstein .
+
+mat:Produkt a mat:Material ;
+    rdfs:label "Produkt" ;
+    mat:hasSubtype mat:Format,
+        mat:Klinker,
+        mat:gebrauchte_Steine,
+        mat:neue_Steine .
+
+mat:Steindicke_100mm a mat:Material ;
+    rdfs:label "Steindicke 100mm" .
+
+mat:Steindicke_120mm a mat:Material ;
+    rdfs:label "Steindicke 120mm" .
+
+mat:Steindicke_140mm a mat:Material ;
+    rdfs:label "Steindicke 140mm" .
+
+mat:Ungebundene_Bauweise a mat:Material ;
+    rdfs:label "Ungebundene Bauweise" ;
+    mat:hasSubtype mat:Bogenpfaesterung,
+        mat:Fischgraetpflaesterung,
+        mat:Fugenbild,
+        mat:Kreispflaesterung,
+        mat:Ornatmentpflaesterung,
+        mat:Reihenpflaesterung,
+        mat:Schuppenpflaesterung,
+        mat:Wildpflaesterung .
+
+mat:Verkehrslastklasse_TP a mat:Material ;
+    rdfs:label "Verkehrslastklasse TP" ;
+    mat:hasSubtype mat:AC_11_L,
+        mat:AC_11_N,
+        mat:AC_16_N,
+        mat:AC_4_L,
+        mat:AC_8_L,
+        mat:AC_8_N,
+        mat:PA_11,
+        mat:PA_8 .
+
+mat:besenstrich a mat:Material ;
+    rdfs:label "besenstrich" .
+
+mat:mit_Einstreu a mat:Material ;
+    rdfs:label "mit Einstreu" ;
+    mat:hasSubtype mat:Color,
+        mat:schwarz .
+
+mat:mit_Oberflaechenbearbeitung a mat:Material ;
+    rdfs:label "mit Oberflächenbearbeitung" ;
+    mat:hasSubtype mat:Geschliffen,
+        mat:gegrindet,
+        mat:gestrahlt .
+
+mat:ohne_Einstreu a mat:Material ;
+    rdfs:label "ohne Einstreu" ;
+    mat:hasSubtype mat:Color,
+        mat:mit_Einstreu,
+        mat:schwarz .
+
+mat:schwarz a mat:Material ;
+    rdfs:label "schwarz" ;
+    mat:hasSubtype mat:Color,
+        mat:Standard_Geruestkorn,
+        mat:sepzielles_Geruestkorn .
+
+mat:sepzielles_Geruestkorn a mat:Material ;
+    rdfs:label "sepzielles Gerüstkorn" ;
+    mat:hasSubtype mat:mit_Oberflaechenbearbeitung,
+        mat:ohne_Oberflaechenbearbeitung .
+
+mat:wasserundurchlaessige_Steine a mat:Material ;
+    rdfs:label "wasserundurchlässige Steine" ;
+    mat:hasSubtype mat:Betonsteine,
+        mat:Klinker,
+        mat:Steindicke_60mm,
+        mat:Steindicke_80mm .
+
+mat:allseitig_bruchrau a mat:Material ;
+    rdfs:label "allseitig bruchrau" ;
+    mat:hasSubtype mat:Format,
+        mat:Oberseite_bruchrau_Rest_gesaegt,
+        mat:Oberseite_gesaegt_und_aufgeraut_Rest_gesaegt,
+        mat:gebrauchte_Steine,
+        mat:neue_Steine .
+
+mat:Oberseite_bruchrau_Rest_gesaegt a mat:Material ;
+    rdfs:label "Oberseite bruchrau, Rest gesägt" ;
+    mat:hasSubtype mat:gebrauchte_Steine,
+        mat:neue_Steine,
+        mat:scharfkantig .
+
+mat:Oberseite_gesaegt_und_aufgeraut_Rest_gesaegt a mat:Material ;
+    rdfs:label "Oberseite gesägt und aufgeraut, Rest gesägt" ;
+    mat:hasSubtype mat:gebrauchte_Steine,
+        mat:geflammt,
+        mat:geschliffen,
+        mat:gestockt,
+        mat:neue_Steine,
+        mat:schariert .
+
+mat:Pflasterstein_Typ_1113 a mat:Material ;
+    rdfs:label "Pflasterstein Typ 11/13" .
+
+mat:Pflasterstein_Typ_811 a mat:Material ;
+    rdfs:label "Pflasterstein Typ 8/11" .
+
+mat:Steindicke_80mm a mat:Material ;
+    rdfs:label "Steindicke 80mm" ;
+    mat:hasSubtype mat:wasserdurchlaessige_Steine,
+        mat:wasserundurchlaessige_Steine .
+
+mat:Verkehrslastklasse_T4 a mat:Material ;
+    rdfs:label "Verkehrslastklasse T4" ;
+    mat:hasSubtype mat:Pflasterstein_Typ_1416,
+        mat:Steindicke_160mm,
+        mat:Steindicke_180mm .
+
+mat:geschliffen a mat:Material ;
+    rdfs:label "geschliffen" ;
+    mat:hasSubtype mat:Versiegelung,
+        mat:abgesaeuert,
+        mat:besenstrich,
+        mat:gefast,
+        mat:gestrahlt,
+        mat:scharfkantig .
+
+mat:gestrahlt a mat:Material ;
+    rdfs:label "gestrahlt" ;
+    mat:hasSubtype mat:gefast,
+        mat:scharfkantig .
+
+mat:gefast a mat:Material ;
+    rdfs:label "gefast" .
+
+mat:Verkehrslastklasse_T2 a mat:Material ;
+    rdfs:label "Verkehrslastklasse T2" ;
+    mat:hasSubtype mat:MA_11_N,
+        mat:MA_4_N,
+        mat:MA_8_N,
+        mat:Pflasterstein_Typ_1113,
+        mat:Pflasterstein_Typ_1416,
+        mat:Pflasterstein_Typ_811,
+        mat:Steindicke_100mm,
+        mat:Steindicke_120mm,
+        mat:Steindicke_140mm,
+        mat:Steindicke_80mm .
+
+mat:neue_Steine a mat:Material ;
+    rdfs:label "neue Steine" ;
+    mat:hasSubtype mat:gebrauchte_Steine .
+
+mat:Verkehrslastklasse_T1 a mat:Material ;
+    rdfs:label "Verkehrslastklasse T1" ;
+    mat:hasSubtype mat:02,
+        mat:08,
+        mat:Flusswackenstein,
+        mat:MA_11_N,
+        mat:MA_4_N,
+        mat:MA_8_N,
+        mat:Pflasterstein_Typ_1113,
+        mat:Pflasterstein_Typ_68,
+        mat:Pflasterstein_Typ_811,
+        mat:Steindicke_100mm,
+        mat:Steindicke_120mm,
+        mat:Steindicke_140mm,
+        mat:Steindicke_80mm,
+        mat:Verkehrslastklasse_T2,
+        mat:Verkehrslastklasse_T3,
+        mat:Verkehrslastklasse_T4 .
+
+mat:Verkehrslastklasse_T3 a mat:Material ;
+    rdfs:label "Verkehrslastklasse T3" ;
+    mat:hasSubtype mat:AC_11_S,
+        mat:AC_8_S,
+        mat:MA_11_S,
+        mat:MA_8_S,
+        mat:Pflasterstein_Typ_1113,
+        mat:Pflasterstein_Typ_1416,
+        mat:Pflasterstein_Typ_811,
+        mat:SMA_11,
+        mat:SMA_8,
+        mat:Steindicke_100mm,
+        mat:Steindicke_120mm,
+        mat:Steindicke_140mm,
+        mat:Steindicke_80mm .
+
+mat:gebrauchte_Steine a mat:Material ;
+    rdfs:label "gebrauchte Steine" .
+
+mat:scharfkantig a mat:Material ;
+    rdfs:label "scharfkantig" ;
+    mat:hasSubtype mat:Kanten_gebrochen,
+        mat:Kanten_gefast,
+        mat:gebrauchte_Steine,
+        mat:neue_Steine .
+
